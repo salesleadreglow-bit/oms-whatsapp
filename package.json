@@ -1,0 +1,19 @@
+{
+  "name": "oms-whatsapp",
+  "version": "2.0.0",
+  "description": "Order Management System — WhatsApp Order Parser with SQLite",
+  "main": "server.js",
+  "author": "Mohamad Viekry",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "sql.js": "^1.11.0"
+  }
+}
